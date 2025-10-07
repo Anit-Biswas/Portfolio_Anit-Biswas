@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/69bffc6c05.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="lo.jpeg" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#protfolio">Protfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Full Stack Developer</p><br>
+                <h1>Hi, I'm <span>Anit Biswas</span><br><br> From Berhampore, Murshidabad,<br><br> West Bengal, India</h1>
+            </div>
+        </div>
+    </div>
+    <!-- -------About----- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="2ndbackground.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                        <p> I’m Anit Biswas, a passionate and motivated Computer Science and Engineering student with a keen interest in Full-stack web development and the MICROSOFT .NET MVC. I started my journey with a Diploma in Computer Software Technology from Sheikhpara A.R.M Polytechnic (2021–2024, CGPA: 7.5), and I’m currently pursuing my B.Tech in CSE from Murshidabad College of Engineering and Technology.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                           <section class="skills-section">
+                            <h2>🔧 Skills</h2>
+                            <div class="skills-container">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>MongoDB</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>C#</span>
+                            <span>ASP.NET</span>
+                            <span>AI & CLOUD</span>
+                            <span>Python</span>
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>Communication</span>
+                            <span>Problem Solving</span>
+                            <span>Logical Thinking</span>
+                            </div>
+                            </section>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                        <section class="experience-section">
+                        <h2>💼 Experience</h2>
+
+                        <div class="experience-card">
+                            <h3>Internship at Sturtle Security Pvt. Ltd</h3>
+                            <p class="role">AI and ML using Python</p>
+                            <p class="date">📅 19/09/2023 – 18/10/2023</p>
+                            <p class="location">📍 Aranghata RD, Birnagar, Nadia, West Bengal, 741127</p>
+                        </div>
+
+                        <div class="experience-card">
+                            <h3>Internship at Ardent Computech Pvt. Ltd</h3>
+                            <p class="role">Microsoft .NET MVC</p>
+                            <p class="date">📅 01/01/2024 – 29/02/2024</p>
+                            <p class="location">📍 Sector V, Bidhannagar, Kolkata, West Bengal, 700091</p>
+                        </div>
+                        </section>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                           <section class="education-section">
+                            <h2>🎓 Education</h2>
+
+                            <div class="education-card">
+                            <h3>Hatinagar A.S Vidyapith</h3>
+                            <p class="course">West Bengal Board of Secondary Education (WBBSE)</p>
+                            <p class="year">📅 Year of Passing: 2016</p>
+                            </div>
+
+                            <div class="education-card">
+                            <h3>Hatinagar A.S Vidyapith</h3>
+                            <p class="course">West Bengal Council of Higher Secondary Education (WBCHSE)</p>
+                            <p class="year">📅 Year of Passing: 2018</p>
+                            </div>
+
+                            <div class="education-card">
+                            <h3>Krishnath College, Kalyani University</h3>
+                            <p class="course">Graduation</p>
+                            <p class="year">📅 Year of Passing: 2021</p>
+                            </div>
+
+                            <div class="education-card">
+                            <h3>Sheikhpara A.R.M Polytechnic</h3>
+                            <p class="course">Diploma in Computer Software Technology</p>
+                            <p class="year">📅 Year of Passing: 2024</p>
+                            </div>
+
+                            <div class="education-card">
+                            <h3>Murshidabad College of Engineering and Technology</h3>
+                            <p class="course">Bachelor of Technology (B.Tech in CSE)</p>
+                            <p class="year">📅 Running (2024 – 2027)</p>
+                            </div>
+                            </section>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ------Servives------ -->
+     <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Servives</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>💻Front-End Web Design</h2>
+                    <p>Responsive website design using HTML, CSS, JavaScript.(e.g., portfolio site, landing page, business website)</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <h2>☁️ AI & Cloud Solutions</h2>
+                    <p>Provide AI-powered web and Python applications, basic ML model development, data analysis, and cloud deployment using IBM Cloud and Python tools.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>💻Full-Stack Web Development</h2>
+                    <p>Both front-end and back-end integration using MERN Stack and ASP.NET with database</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h2>🧰Tools</h2>
+                    <p>Visual Studio – ASP.NET & C# development Visual Studio Code – Front-end (HTML, CSS, JS) projects SQL Server / SSMS – Database management & integration Git & GitHub – Version control and project hosting</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+     </div>
+
+    <!-- ------My WORK----- -->
+     <div id="protfolio">
+        <div class="container">
+            <h1 class="sub-title">My Works</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="1.jpeg">
+                    <div class="layer">
+                        <h3>🛍️ E-commerce Frontend</h3>
+                        <p>A simple responsive e-commerce front-end (Myntra-style) built using HTML and CSS — product listing, product detail, cart UI mockup.</p>
+                        <a href="https://github.com/Anit-Biswas/Myntra_webPage"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="2.jpeg">
+                    <div class="layer">
+                        <h3>🛍️ E-commerce Frontend</h3>
+                        <p>A simple responsive e-commerce front-end (Amazon-style) built using HTML and CSS — product listing, product detail, cart UI mockup.</p>
+                        <a href="https://github.com/Anit-Biswas/Amazon_webpage_clone"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="3.jpeg">
+                    <div class="layer">
+                        <h3>♻️ SmartWaste</h3>
+                        <p>A digitalized waste management web app that tracks, records, and manages waste collection requests, payments, and data for better environmental monitoring and government policy-making.</p>
+                        <a href="https://github.com/Anit-Biswas/Waste_management_website"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="4.jpeg">
+                    <div class="layer">
+                        <h3>🛍️ ShopEase</h3>
+                        <p>A front-end e-commerce website inspired by Myntra, built using HTML, CSS, and JavaScript. It includes features like product listings, search bar, category filter, cart page, and responsive design.</p>
+                        <a href="https://github.com/Anit-Biswas/Myntra_Functional_Clone"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+     </div>
+     <!-- ------------contact---------- -->
+      <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> biswasanit70@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 7076773529</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1EFRiY2Ttk/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/_anit_biswas?igsh=MXJuMXUxeDZoaGk4bw==&utm_source=ig_contact_invite"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="www.linkedin.com/in/anit-biswas-b8452b2a4"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://mail.google.com/mail/u/0/#inbox"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://github.com/Anit-Biswas"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <a href="Anit CV.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="Email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2025 Anit Biswas. All rights reserved.</p>
+        </div>
+      </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (var tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (var tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+         var sidemenu = document.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwnyv7uQ4U5M2iyPPXRFgAjevAR1VJ4V6JBIFqQENg9QXY1X3mCjgA4-5fME0g0DyF2BQ/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+    </script>
+</body>
+</html>
+</body>
+</html>
